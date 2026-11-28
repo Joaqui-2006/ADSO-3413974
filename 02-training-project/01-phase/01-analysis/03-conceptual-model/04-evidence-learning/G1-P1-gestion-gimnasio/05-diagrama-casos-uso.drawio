@@ -1,0 +1,184 @@
+<mxfile host="app.diagrams.net" modified="2026-11-28T16:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="page-access" name="01 Acceso y actores">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Personal autorizado" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="360" width="150" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="80" y="700" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Recepcionista" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#0F9F86;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="700" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Entrenador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#7652D6;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="700" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="Sistema de gestión de gimnasio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=3;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="920" y="250" width="560" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="CU-01&#10;Iniciar sesión" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2563EB;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1060" y="440" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Generalización" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=0;" parent="1" edge="1" source="3" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="Generalización" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=0;" parent="1" edge="1" source="4" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="Generalización" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=0;" parent="1" edge="1" source="5" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-members" name="02 Socios y membresías">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Recepcionista" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#0F9F86;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="390" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#2563EB;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="820" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Sistema de gestión de gimnasio&#10;Socios y membresías" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;strokeWidth=3;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="140" width="1080" height="850" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="CU-02&#10;Registrar socio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#2563eb;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="230" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="CU-03&#10;Consultar socio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#2563eb;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="350" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="CU-04&#10;Actualizar datos del socio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#2563eb;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="470" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="CU-06&#10;Registrar membresía" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#2563eb;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="590" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="CU-07&#10;Renovar membresía" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#2563eb;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="710" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="CU-05&#10;Configurar planes de membresía" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FAF7FF;strokeColor=#7652d6;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="800" y="870" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="3" target="15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-payments" name="03 Pagos y asistencia">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Recepcionista" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#0F9F86;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="370" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Entrenador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#7652D6;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="790" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Sistema de gestión de gimnasio&#10;Pagos y asistencia" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F9F86;strokeWidth=3;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="140" width="1130" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="CU-08&#10;Registrar pago" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFFCF8;strokeColor=#0f9f86;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="600" y="280" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="CU-09&#10;Emitir comprobante" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFFCF8;strokeColor=#0f9f86;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1090" y="280" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="CU-10&#10;Aplicar descuento" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF8F2;strokeColor=#c65b21;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="600" y="510" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="CU-11&#10;Registrar asistencia" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFFCF8;strokeColor=#0f9f86;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="600" y="780" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="CU-12&#10;Validar vigencia de membresía" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFFCF8;strokeColor=#0f9f86;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1090" y="780" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="3" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="«include»" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;dashPattern=8 8;strokeColor=#2563EB;strokeWidth=2;endArrow=open;endFill=0;fontSize=14;fontStyle=1;" parent="1" edge="1" source="10" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="«extend»&#10;[promoción vigente o autorización]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;dashPattern=8 8;strokeColor=#C65B21;strokeWidth=2;endArrow=open;endFill=0;fontSize=14;fontStyle=1;" parent="1" edge="1" source="12" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="«include»" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;dashPattern=8 8;strokeColor=#2563EB;strokeWidth=2;endArrow=open;endFill=0;fontSize=14;fontStyle=1;" parent="1" edge="1" source="13" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-admin" name="04 Administración y clases">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#2563EB;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="440" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Entrenador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#7652D6;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="1330" y="760" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Sistema de gestión de gimnasio&#10;Administración, clases y reportes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7652D6;strokeWidth=3;fontSize=18;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="380" y="140" width="1080" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="CU-13&#10;Gestionar horarios de clase" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FAF7FF;strokeColor=#7652d6;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="770" y="300" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="CU-14&#10;Asignar entrenador a clase" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FAF7FF;strokeColor=#7652d6;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="770" y="500" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="CU-16&#10;Generar reportes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FAF7FF;strokeColor=#7652d6;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="770" y="700" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="CU-15&#10;Consultar horarios de clase" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FAF7FF;strokeColor=#7652d6;strokeWidth=2;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="770" y="870" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="2" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=none;" parent="1" edge="1" source="3" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
